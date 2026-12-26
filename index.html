@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101820">
+  <title>1xBet Coupon Finder</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="top">
+      <div class="brand"><span class="mark">1X</span><div><strong>COUPON FINDER</strong><small>Recherche de combinés</small></div></div>
+      <span class="status"><i></i> Interface prête</span>
+    </header>
+
+    <section class="hero">
+      <p class="eyebrow">VOTRE OUTIL DE RECHERCHE</p>
+      <h1>Retrouvez les détails<br><em>de votre combiné.</em></h1>
+      <p class="intro">Saisissez le numéro du coupon pour lancer une recherche. La récupération des données nécessite une source autorisée compatible avec 1xBet.</p>
+    </section>
+
+    <section class="panel">
+      <label for="coupon">Numéro du combiné</label>
+      <div class="searchline">
+        <input id="coupon" inputmode="numeric" autocomplete="off" placeholder="Ex. : 80808545112">
+        <button id="searchBtn">Rechercher <span>→</span></button>
+      </div>
+      <p class="hint">Entrez uniquement le numéro du coupon, sans espace.</p>
+      <div id="notice" class="notice" role="status" aria-live="polite" hidden></div>
+    </section>
+
+    <section id="results" class="results" hidden>
+      <div class="results-head"><div><p class="eyebrow">RÉSULTAT DE RECHERCHE</p><h2 id="resultTitle">Coupon</h2></div><span id="resultState" class="pill"></span></div>
+      <div id="events"></div>
+    </section>
+
+    <section class="connect">
+      <div class="connect-icon">↗</div>
+      <div class="connect-copy">
+        <h2>Ouvrir 1xBet</h2>
+        <p>Connectez-vous uniquement sur le site officiel. Cette application ne collecte pas vos identifiants et ne peut pas lire automatiquement votre session 1xBet.</p>
+      </div>
+      <a class="secondary" href="https://1xbet.com/" target="_blank" rel="noopener noreferrer">Accéder à 1xBet ↗</a>
+    </section>
+
+    <footer>Outil indépendant, non affilié à 1xBet. Ne saisissez jamais votre mot de passe sur cette page.</footer>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>
