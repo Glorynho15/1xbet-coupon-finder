@@ -7,7 +7,7 @@ from fastapi.responses import FileResponse
 from fastapi.staticfiles import StaticFiles
 
 app = FastAPI(title="1xBet Coupon Finder", version="2.0.0")
-FRONTEND = os.path.join(os.path.dirname(__file__), "..", "frontend")
+FRONTEND = os.path.dirname(__file__)
 app.mount("/static", StaticFiles(directory=FRONTEND), name="static")
 
 @app.get("/")
